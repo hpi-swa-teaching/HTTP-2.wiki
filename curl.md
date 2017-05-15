@@ -1,24 +1,32 @@
+# Curl
+
+* ignored Upgrade request:
 ```
-curl -v twitter.com
-* Rebuilt URL to: twitter.com/
-*   Trying 104.244.42.129...
+$ curl --verbose --head --http2 --include http://twitter.com/ > /dev/null
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 104.244.42.1...
 * TCP_NODELAY set
-* Connected to twitter.com (104.244.42.129) port 80 (#0)
-> GET / HTTP/1.1
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Connected to twitter.com (104.244.42.1) port 80 (#0)
+> HEAD / HTTP/1.1
 > Host: twitter.com
 > User-Agent: curl/7.51.0
 > Accept: */*
+> Connection: Upgrade, HTTP2-Settings
+> Upgrade: h2c
+> HTTP2-Settings: AAMAAABkAAQAAP__
 > 
 < HTTP/1.1 301 Moved Permanently
 < content-length: 0
-< date: Mon, 15 May 2017 08:54:21 GMT
+< date: Mon, 15 May 2017 10:35:28 GMT
 < location: https://twitter.com/
 < server: tsa_o
-< set-cookie: guest_id=v1%3A149483846176459086; Domain=.twitter.com; Path=/; Expires=Wed, 15-May-2019 08:54:21 UTC
-< x-connection-hash: d02c0180d0af3e9dbbb960c1cac61f24
+< set-cookie: guest_id=v1%3A149484452851659240; Domain=.twitter.com; Path=/; Expires=Wed, 15-May-2019 10:35:28 UTC
+< x-connection-hash: 2da0f68c24e3e1264ca29eaf1dc2ec9b
 < x-response-time: 99
 < 
 * Curl_http_done: called premature == 0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
 * Connection #0 to host twitter.com left intact
 ```
 
