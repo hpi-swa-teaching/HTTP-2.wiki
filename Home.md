@@ -3,7 +3,7 @@
 * Network Protocols -> ProtocolClient + HTTPSocket
 * WebClientCore: alles
 
-Instructions to get a controllable connection
+## Instructions to get a controllable connection
 * create a raw socket
 ```
 stream := SocketStream openConnectionToHost: (NetNameResolver addressForName: '127.0.0.1') port: 4242.
@@ -12,4 +12,6 @@ stream close. SocketStream[inbuf:4kb/outbuf:4kb]
 ```
   * validated with "nc -l 127.0.0.1 4242"
 
-manual tries with [[curl]]
+## manual tries
+* [[curl]]
+* [[netcat]]
