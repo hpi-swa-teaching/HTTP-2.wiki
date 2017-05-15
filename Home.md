@@ -5,8 +5,8 @@
 
 Instructions to get a controllable connection
 * get a Socket Stream
- * SocketStream openConnectionToHost: hostIP port: portNumber    OR
- * SocketStream openConnectionToHostNamed: hostName port: portNumber
+  * SocketStream openConnectionToHost: hostIP port: portNumber    OR
+  * SocketStream openConnectionToHostNamed: hostName port: portNumber
 * 
 
 manual tries with [[curl]]
