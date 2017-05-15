@@ -16,3 +16,4 @@ stream close. SocketStream[inbuf:4kb/outbuf:4kb]
 * [[curl]] - HTTP client
 * [[netcat]] - plaintext TCP connection
 * [[openssl]] - SSL/TLS-secured plaintext connection
+* [[wireshark]] - network sniffer
