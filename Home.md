@@ -14,6 +14,8 @@ stream close. SocketStream[inbuf:4kb/outbuf:4kb]
 
 ## Create Upgrade Header
 https://http2.github.io/http2-spec/#versioning
+https://http2.github.io/faq/#can-i-implement-http2-without-implementing-http11
+
 ### on plain TCP
 * identification string: h2c
 * special Header Parameter
