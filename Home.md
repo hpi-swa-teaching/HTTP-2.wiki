@@ -13,5 +13,6 @@ stream close. SocketStream[inbuf:4kb/outbuf:4kb]
   * validated with "nc -l 127.0.0.1 4242"
 
 ## manual tries
-* [[curl]]
-* [[netcat]]
+* [[curl]] - HTTP client
+* [[netcat]] - plaintext TCP connection
+* [[openssl]] - SSL/TLS-secured plaintext connection
