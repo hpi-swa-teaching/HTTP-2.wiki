@@ -16,6 +16,8 @@ stream close. SocketStream[inbuf:4kb/outbuf:4kb]
 https://http2.github.io/http2-spec/#versioning
 https://http2.github.io/faq/#can-i-implement-http2-without-implementing-http11
 
+Testing Server: http://stackoverflow.com/questions/37334596/what-website-supports-http-2-on-port-80-with-no-ssl
+
 ### on plain TCP
 * identification string: h2c
 * special Header Parameter
