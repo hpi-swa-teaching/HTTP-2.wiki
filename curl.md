@@ -82,3 +82,29 @@ curl -v --http1.1 -o /dev/null https://twitter.com/
 100  298k  100  298k    0     0  85223      0  0:00:03  0:00:03 --:--:-- 85232
 * Connection #0 to host twitter.com left intact
 ```
+curl --verbose --head --http2 --include http://sohu.com/ > /dev/null
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 220.181.90.20...
+* Connected to sohu.com (220.181.90.20) port 80 (#0)
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0> HEAD / HTTP/1.1
+> Host: sohu.com
+> User-Agent: curl/7.47.1
+> Accept: */*
+> Connection: Upgrade, HTTP2-Settings
+> Upgrade: h2c
+> HTTP2-Settings: AAMAAABkAAQAAP__
+> 
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0< HTTP/1.1 302 Moved Temporarily
+< Server: nginx
+< Date: Fri, 19 May 2017 07:36:19 GMT
+< Content-Type: text/html
+< Content-Length: 154
+< Connection: keep-alive
+< Location: http://www.sohu.com/
+< FSS-Proxy: Powered by 2646903.3957633.3325067
+< 
+  0   154    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+* Connection #0 to host sohu.com left intact
+
+
