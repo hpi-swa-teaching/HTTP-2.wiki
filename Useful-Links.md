@@ -1,0 +1,5 @@
+https://stackoverflow.com/questions/32132059/can-i-implements-http-2-server-without-alpn-support
+
+https://github.com/http2/http2-spec/wiki/Implementations
+
+https://http2.github.io/faq/#can-i-implement-http2-without-implementing-http11
