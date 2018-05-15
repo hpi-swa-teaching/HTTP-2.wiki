@@ -56,7 +56,7 @@ Standard Definition geht er ab Punkt 3 los 1 und 2 sind grobe Beschreibungen.
 |      8.2. Server Push	                     |   |nicht implementiert
 |           8.2.1. Push Requests
 |           8.2.2. Push Responses
-|      8.3. The CONNECT Method	             |  |?nicht implementiert/relevant?
+|      8.3. The CONNECT Method	             |  |nicht implementiert
 |   9. Additional HTTP Requirements/Considerations
 |      9.1. Connection Management            |  |NICHT IMPLEMENTIERT: Es ist möglich, mehrere Verbindungen zu einem Host/Port aufzunehmen
 |           9.1.1. Connection Reuse
