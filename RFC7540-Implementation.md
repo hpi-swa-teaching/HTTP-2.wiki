@@ -60,7 +60,7 @@ Standard Definition geht er ab Punkt 3 los 1 und 2 sind grobe Beschreibungen.
 |   9. Additional HTTP Requirements/Considerations
 |      9.1. Connection Management            |  |NICHT IMPLEMENTIERT: Es ist möglich, mehrere Verbindungen zu einem Host/Port aufzunehmen
 |           9.1.1. Connection Reuse
-|           9.1.2. The 421 (Misdirected Request) Status Code |   | nicht implementiert?
+|           9.1.2. The 421 (Misdirected Request) Status Code |   | nicht implementiert
 |      9.2. Use of TLS Features				     |   | n/a
 |           9.2.1. TLS 1.2 Features
 |           9.2.2. TLS 1.2 Cipher Suites
