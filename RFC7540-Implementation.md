@@ -52,7 +52,7 @@ Standard Definition geht er ab Punkt 3 los 1 und 2 sind grobe Beschreibungen.
 |           8.1.1. Upgrading from HTTP/2     | ✔️ | implementiert (keine Funktionalität)
 |           8.1.2. HTTP Header Fields        | ✔️ | implementiert (H2Header)
 |           8.1.3. Examples                  |   | n/a
-|           8.1.4. Request Reliability Mechanisms in HTTP/2
+|           8.1.4. Request Reliability Mechanisms in HTTP/2|   | nicht implementiert
 |      8.2. Server Push	                     |   |nicht implementiert
 |           8.2.1. Push Requests
 |           8.2.2. Push Responses
