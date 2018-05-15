@@ -47,4 +47,40 @@ Standard Definition geht er ab Punkt 3 los 1 und 2 sind grobe Beschreibungen.
 |          6.9.3. Reducing the Stream Window Size | ✔️ | wird über Settings gemacht
 |      6.10. CONTINUATION                    | ✔️ | Is da 
 |   7. Error Codes                           | ✔️ | Vorhanden Aber Nicht Benutzt
-
+|   8. HTTP Message Exchanges
+|      8.1. HTTP Request/Response Exchange   | ✔️ | impl. H2(Receiving/Sending)State
+|           8.1.1. Upgrading from HTTP/2     | ✔️ | implementiert (keine Funktionalität)
+|           8.1.2. HTTP Header Fields        | ✔️ | implementiert (H2Header)
+|           8.1.3. Examples                  |   | n/a
+|           8.1.4. Request Reliability Mechanisms in HTTP/2
+|      8.2. Server Push	                     |   |nicht implementiert
+|           8.2.1. Push Requests
+|           8.2.2. Push Responses
+|      8.3. The CONNECT Method	             |  |?nicht implementiert/relevant?
+|   9. Additional HTTP Requirements/Considerations
+|      9.1. Connection Management            |  |NICHT IMPLEMENTIERT: Es ist möglich, mehrere Verbindungen zu einem Host/Port aufzunehmen
+|           9.1.1. Connection Reuse
+|           9.1.2. The 421 (Misdirected Request) Status Code |   | nicht implementiert?
+|      9.2. Use of TLS Features				     |   | n/a
+|           9.2.1. TLS 1.2 Features
+|           9.2.2. TLS 1.2 Cipher Suites
+|   10. Security Considerations
+|      10.1. Server Authority
+|      10.2. Cross-Protocol Attacks
+|      10.3. Intermediary Encapsulation Attacks
+|      10.4. Cacheability of Pushed Responses
+|      10.5. Denial-of-Service Considerations
+|           10.5.1. Limits on Header Block Size
+|           10.5.2. CONNECT Issues
+|      10.6. Use of Compression
+|      10.7. Use of Padding
+|      10.8. Privacy Considerations
+|   11. IANA Considerations
+|      11.1. Registration of HTTP/2 Identification Strings
+|      11.2. Frame Type Registry
+|      11.3. Settings Registry
+|      11.4. Error Code Registry
+|      11.5. HTTP2-Settings Header Field Registration
+|      11.6. PRI Method Registration
+|      11.7. The 421 (Misdirected Request) HTTP Status Code
+|      11.8. The h2c Upgrade Token
