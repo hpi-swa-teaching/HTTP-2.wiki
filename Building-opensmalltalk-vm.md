@@ -1,3 +1,6 @@
+# Checkout
+https://github.com/hesiod/opensmalltalk-vm/tree/squeakssl-alpn
+
 # Building
 - `scripts/updateSCCSVersions`
 - `cd build.linux64x64/squeak.cog.spur/build.debug`
